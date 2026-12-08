@@ -16,4 +16,4 @@ if os.getenv("OPENAI_API_KEY"):
 else:
     st.warning("API키가 아직 없어요. 지금 단계는 없어도 괜찮아요.")
 
-
+# 데이터 살펴보기
